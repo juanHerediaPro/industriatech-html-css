@@ -1,0 +1,280 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+h1{font-size: 3.3em;}
+h2{font-size: 2.7em;}
+h3{font-size: 2em;}
+p{font-size: 1.25em;}
+ul{list-style: none;}
+li{font-size: 1.24em;}
+
+button{
+    font-size: 1.0em;
+    padding: 0.5em 1.0em;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #45a049;
+}
+
+.container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1em;
+}
+
+header{
+    background-color: #f8f9fa;
+    padding: 1em;
+    text-align: center;
+    border-bottom: 1px solid #dee2e6;
+}
+
+header .logo{
+    margin: 0;
+    padding: 25px 30px;
+    color: #45a049;
+    font-weight: bold;
+    font-size: 1.6em;
+}
+
+header nav{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+
+header a{
+    padding: 5px 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+header a:hover{
+    background-color: #e9ecef;
+    border-radius: 5px;
+    color: #45a049;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 70vh; 
+    color: white;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 0.5em;
+}
+
+
+#somos .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2em 1em;
+}
+
+.color-industriatech{ color: #45a049;}
+
+#nuestros-cursos{
+    background-color: black;
+    color: white;
+}
+
+#nuestros-cursos .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2em 1em;
+}
+
+#nuestros-cursos p{
+    display: none;
+}
+
+#nuestros-cursos .cursos{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 5px;
+    margin: 17px;
+    border-radius: 20px;
+}
+
+.cursos:first-child{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img2.jpg);
+}
+
+.cursos:nth-child(2){
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img3.jpg);
+}
+
+.cursos:nth-child(3){
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img4.jpg);
+}
+
+#caracteristicas .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+#caracteristicas h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.0em;
+}
+
+#caracteristicas li{
+    font-size: 1.25em;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+#caracteristicas h2 .color-industriatech {
+    margin-left: 8px;
+}
+
+#aplica-ya{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2em 1em;
+    background-color: black;
+    color: white;
+}
+ 
+footer{
+    background-color: whitesmoke
+}
+
+footer p{
+    text-align: center;
+    padding: 1em;
+    margin: 0;
+    color: #6c757d;
+}
+
+@media (min-width: 720px){
+    
+    header{
+        position: fixed;
+        width: 100%;
+    }
+    
+    header .container{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    header nav{
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0% ;
+    }
+
+    header a{
+        padding: 10px 15px;
+        margin: 0 5px;
+    }
+    
+    header .logo{
+        font-size: 2.0em;
+        padding: 20px 30px;
+    }
+
+    #hero h1{
+        font-size: 3.5em;
+        margin-bottom: 0.5em;
+    }
+
+    #hero button{
+        font-size: 1.2em;
+        padding: 0.8em 1.5em;
+    }
+
+    #somos .container{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    #somos .texto{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 2em;
+    }
+
+    #somos .img-container{
+        background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img5.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 300px;
+        width: 100%;
+        border-radius: 5%;
+    }
+
+    #nuestros-cursos .programas {
+        display: flex;
+        justify-content: center;
+    }
+
+    #nuestros-cursos p{
+        display: block;
+        margin-bottom: 30px;
+    }
+
+    #nuestros-cursos .cursos{
+        padding: 2em 1em;
+    }
+
+    #carateristicas{
+
+    }
+
+    #caracteristicas .container{
+        display: flex;
+        text-align: initial;
+    }
+
+
+}
